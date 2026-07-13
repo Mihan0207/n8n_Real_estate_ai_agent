@@ -1,5 +1,5 @@
 # n8n_Real_estate_ai_agent
-An n8n workflow to create an agentic ai chatbot that helps customer to pick the relevant Real estate investment.
+An n8n workflow to create an agentic ai chatbot that helps customer to decide between whether to rent or buy an Real estate investment.
 # Installation Steps:
 1. Copy the raw JSON code from the .json file in this repository.
 
